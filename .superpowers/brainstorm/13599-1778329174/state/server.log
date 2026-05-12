@@ -1,0 +1,2 @@
+{"type":"server-started","port":54337,"host":"127.0.0.1","url_host":"localhost","url":"http://localhost:54337","screen_dir":"/Users/jasonzhou/Toys/test/.superpowers/brainstorm/13599-1778329174/content","state_dir":"/Users/jasonzhou/Toys/test/.superpowers/brainstorm/13599-1778329174/state"}
+{"type":"server-stopped","reason":"owner process exited"}
